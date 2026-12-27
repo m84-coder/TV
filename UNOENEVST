@@ -1,18 +1,4 @@
 #EXTM3U
-#EXTINF:-1, CNN Chile
-http://199.188.103.176:8000/play/a07a/index.m3u8
-#EXTINF:-1, CREO TV
-http://199.188.103.176:8000/play/a0fm/index.m3u8
-#EXTINF:-1, EXITOSA TV
-http://199.188.103.176:8000/play/a0g4/index.m3u8
-#EXTINF:-1, Golden Edge
-http://199.188.103.176:8000/play/a061/index.m3u8
-#EXTINF:-1, HBO Signature
-http://199.188.103.176:8000/play/a06p/index.m3u8
-#EXTINF:-1, HBO Xtreme SD
-http://199.188.103.176:8000/play/a0az/index.m3u8
-#EXTINF:-1, Latina HD
-http://199.188.103.176:8000/play/a0fj/index.m3u8
 #EXTINF:-1, 00.ATV SUR HD
 http://177.53.153.207:8000/play/a018/index.m3u8
 #EXTINF:-1, 00.ATV+ HD
